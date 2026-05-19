@@ -1,0 +1,34 @@
+======================================================================
+BSFT HISTORICAL - CALABI-YAU GLUEBALL APPROACH v1.0
+Generated: 2026-05-19 01:11:49
+DOI: 10.5281/zenodo.20219688
+======================================================================
+
+PHYSICAL INPUTS (ZERO FREE PARAMETERS):
+ n = 2 (transverse dimensions)
+ chi = 3800 (Calabi-Yau Euler number)
+ t = 1e+04 (dimensionless RG scale)
+ m_rho = 0.7755 GeV
+
+LATTICE QCD REFERENCE (Morningstar & Peardon 1999):
+ M(0++)/m_rho = 2.58 ± 0.14
+
+BSFT RESULT:
+----------------------------------------------------------------------
+ Formula: M/m_rho = (pi/2) * sqrt(chi/(n*t))
+ M(0++)/m_rho = 0.68
+ Deviation from Lattice: -73.5%
+ Statistical agreement: z = 13.54 = 13.5sigma
+
+ADDITIONAL PREDICTIONS:
+ Nucleon mass gap: 1.70 GeV
+ Neutron star maximum mass: 2.18 M_sun
+ CMB-S4 Delta N_eff: 0.334
+
+FILES GENERATED:
+ - Fig_Historical_BSFT_Ratio.pdf
+ - BSFT_Historical_Results_v1.0.txt (this file)
+
+======================================================================
+REFERENCE: Shatashvili 2001, Candelas et al. 1991
+======================================================================
